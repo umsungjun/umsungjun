@@ -1,44 +1,16 @@
+<a href="https://umsungjun.com/about"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/intro.svg?v=eed92ed1"><img alt="안녕하세요, 꾸준함을 강점으로 삼고 있는 프론트엔드 개발자 엄성준 입니다." src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/intro.svg?v=eed92ed1" width="840"></picture></a>
 
-## 🔥 About Me
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/h-projects.svg?v=2e5bbc16"><img alt="My Open Source Projects" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/h-projects.svg?v=2e5bbc16" width="282"></picture>
 
-### 안녕하세요, 꾸준함을 강점으로 삼고 있는 프론트엔드 개발자 엄성준 입니다.
+<a href="https://www.npmjs.com/package/react-head-safe"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/pj-1.svg?v=c80dd99a"><img alt="react-head-safe" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/pj-1.svg?v=c80dd99a" width="378"></picture></a> <a href="https://www.npmjs.com/package/react-device-check"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/pj-2.svg?v=41cb4219"><img alt="react-device-check" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/pj-2.svg?v=41cb4219" width="378"></picture></a>
 
-## ✨ Managed Channels
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/h-contrib.svg?v=babce5fe"><img alt="Open Source Contribution" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/h-contrib.svg?v=babce5fe" width="289"></picture>
 
-- **SUNGJUNN**
-  - 게임·운동·드라이브할 때 듣는 EDM 음악 채널
-  - YouTube: [@sungjunnmusic](https://www.youtube.com/@sungjunnmusic)
-- **인간서사**
-  - 한 사람의 삶을 애니메이션으로 보여주는 인물 이야기 채널
-  - YouTube: [@inganseosa](https://www.youtube.com/@inganseosa)
-- **3초 개발 면접**
-  - 개발 면접 단골 질문을 3초 퀴즈로 풀어 보는 쇼츠 채널
-  - YouTube: [@3초개발면접](https://www.youtube.com/@3초개발면접)
-  - Instagram: [@3sec.dev.interview](https://www.instagram.com/3sec.dev.interview/)
-- **3초 경제 상식**
-  - 생활 속 돈 계산과 경제 상식을 공식 자료로 짚는 쇼츠 채널
-  - YouTube: [@3초경제상식](https://www.youtube.com/@3초경제상식)
-  - Instagram: [@3sec.econ.basics](https://www.instagram.com/3sec.econ.basics/)
-
-## 🧑‍💻 My Open Source Projects
-
-### [react-head-safe](https://www.npmjs.com/package/react-head-safe)
-
-[![npm](https://img.shields.io/badge/npm-v1.11.2%20%E2%80%A2%203.6k%20downloads%20%E2%80%A2%20MIT-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/react-head-safe)
-
-A lightweight SEO optimization library that resolves meta tag duplication issues in <code>react-helmet-async</code>
-
-### [react-device-check](https://www.npmjs.com/package/react-device-check)
-
-[![npm](https://img.shields.io/badge/npm-v0.2.1%20%E2%80%A2%201.4k%20downloads%20%E2%80%A2%20MIT-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/react-device-check)
-
-Lightweight React hooks for accurate device and OS detection — zero dependencies, works in both <code>React</code> and <code>Next.js</code>
-
-## 🌍 Open Source Contribution
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/contrib-1.svg?v=52160bb7"><img alt="open source contribution" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/contrib-1.svg?v=52160bb7" width="378"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/contrib-2.svg?v=35dce24d"><img alt="open source contribution" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/contrib-2.svg?v=35dce24d" width="378"></picture>
 
 <details open>
 <summary><b><a href="https://github.com/toss/es-toolkit">toss / es-toolkit</a></b></summary>
-<ul style="line-height: 2; margin-top: 8px;">
+<ul>
   <li>✨ <a href="https://github.com/toss/es-toolkit/pull/1159">PR #1159</a> - <code>ary</code> 함수 벤치마크 추가</li>
   <li>✨ <a href="https://github.com/toss/es-toolkit/pull/1197">PR #1197</a> - <code>identity</code> 함수 벤치마크 추가</li>
   <li>✨ <a href="https://github.com/toss/es-toolkit/pull/1273">PR #1273</a> - <code>take</code> 함수 JSDoc 및 벤치마크 추가</li>
@@ -48,7 +20,7 @@ Lightweight React hooks for accurate device and OS detection — zero dependenci
 
 <details>
 <summary><b><a href="https://github.com/mdn/translated-content">mdn / translated-content</a></b></summary>
-<ul style="line-height: 2; margin-top: 8px;">
+<ul>
   <li>✨ <a href="https://github.com/mdn/translated-content/pull/29197">PR #29197</a> - MDN <code>Right shift (>>)</code> 신규 번역</li>
   <li>✨ <a href="https://github.com/mdn/translated-content/pull/29279">PR #29279</a> - MDN <code>typeof</code> 문서를 영어 원문과 동기화</li>
   <li>🌱 <a href="https://github.com/mdn/translated-content/pull/29314">PR #29314</a> - MDN <code>for...of</code> 문서 영어 원문과 동기화</li>
@@ -65,7 +37,7 @@ Lightweight React hooks for accurate device and OS detection — zero dependenci
 
 <details>
 <summary><b><a href="https://github.com/toss/frontend-fundamentals">toss / Frontend Fundamentals</a></b></summary>
-<ul style="line-height: 2; margin-top: 8px;">
+<ul>
   <li>✨ <a href="https://github.com/toss/frontend-fundamentals/pull/207">PR #207</a> - 이미지 예시를 코드 블록으로 변경, 설명 문구 개선</li>
   <li>✨ <a href="https://github.com/toss/frontend-fundamentals/pull/211">PR #211</a> - 이미지 경로 수정으로 렌더링 문제 해결</li>
   <li>✨ <a href="https://github.com/toss/frontend-fundamentals/pull/380">PR #380</a> - 이미지 파일 <code>import</code> 시 타입 에러 해결 방법 추가</li>
@@ -74,35 +46,35 @@ Lightweight React hooks for accurate device and OS detection — zero dependenci
 
 <details>
 <summary><b><a href="https://github.com/ssi02014/react-query-tutorial">react-query-tutorial</a></b></summary>
-<ul style="line-height: 2; margin-top: 8px;">
+<ul>
   <li>✨ <a href="https://github.com/ssi02014/react-query-tutorial/pull/41">PR #41</a> - 문체 변경 및 <code>cacheTime</code> 초기화 내용 추가</li>
 </ul>
 </details>
 
 <details>
 <summary><b><a href="https://github.com/daangn/stackflow">daangn / stackflow</a></b></summary>
-<ul style="line-height: 2; margin-top: 8px;">
+<ul>
   <li>✨ <a href="https://github.com/daangn/stackflow/pull/603">PR #603</a> - <code>ActivityComponentType</code>에 <code>import type</code> 적용으로 런타임 에러 방지</li>
 </ul>
 </details>
 
 <details>
 <summary><b><a href="https://github.com/luciancah/nextjs-ko">Nextjs 한글 문서</a></b></summary>
-<ul style="line-height: 2; margin-top: 8px;">
+<ul>
   <li>✨ <a href="https://github.com/luciancah/nextjs-ko/pull/158">PR #158</a> - <code>ExternalImage</code>의 <code>baseUrl</code> 수정으로 이미지 출력 문제 해결</li>
 </ul>
 </details>
 
 <details>
 <summary><b><a href="https://github.com/hamsurang/react-ko-form">React Hook Form 한글 문서</a></b></summary>
-<ul style="line-height: 2; margin-top: 8px;">
+<ul>
   <li>✨ <a href="https://github.com/hamsurang/react-ko-form/pull/100">PR #100</a> - 중복된 <code>&lt;Component {...pageProps} /&gt;</code> 제거로 중복 렌더링 문제 해결</li>
 </ul>
 </details>
 
 <details>
 <summary><b><a href="https://github.com/NaverPayDev/hidash">NaverPayDev / hidash</a></b></summary>
-<ul style="line-height: 2; margin-top: 8px;">
+<ul>
   <li>✨ <a href="https://github.com/NaverPayDev/hidash/pull/250">PR #250</a> - README의 CI 배지 URL 수정</li>
   <li>✨ <a href="https://github.com/NaverPayDev/hidash/pull/252">PR #252</a> - <code>isArray</code> 함수 테스트 및 벤치마크 추가</li>
   <li>✨ <a href="https://github.com/NaverPayDev/hidash/pull/253">PR #253</a> - <code>isFunction</code> 함수 벤치마크 추가</li>
@@ -118,5 +90,12 @@ Lightweight React hooks for accurate device and OS detection — zero dependenci
 </ul>
 </details>
 
-## 📝 [Latest Blog Posts](https://umsungjun.com/blog)
-<ul style='line-height: 2;'><li><a href=https://umsungjun.com/blog/autowini-item-detail-jsp-next-migration target="_blank">Autowini 매물 상세 페이지 JSP → Next.js 이관과 SSR 도입에서 만난 CDN 문제</a></li><li><a href=https://umsungjun.com/blog/umsungjuncom%EC%9D%84-%EB%A7%8C%EB%93%A4%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0%EC%99%80-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EC%86%8C%EA%B0%9C target="_blank">umsungjun.com을 만들게 된 이유와 페이지별 소개</a></li><li><a href=https://umsungjun.com/blog/nextjs-%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%B0%A9%EC%8B%9D-%EB%84%A4-%EA%B0%80%EC%A7%80csr-ssr-ssg-isr%EC%99%80-hydration-%ED%86%BA%EC%95%84%EB%B3%B4%EA%B8%B0 target="_blank">Next.js 렌더링 방식 네 가지(CSR, SSR, SSG, ISR)와 Hydration 톺아보기</a></li><li><a href=https://umsungjun.com/blog/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%84%EC%86%A1%EB%9F%89-31mb-12mb-cdn%EA%B3%BC-srcset%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0 target="_blank">이미지 전송량 31MB → 1.2MB, CDN과 srcset으로 이미지 최적화하기</a></li><li><a href=https://umsungjun.com/blog/react-core-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B6%84%EB%A6%AC%EC%99%80-akamai-cdn-%EC%BA%90%EC%8B%9C-%EC%A0%81%EC%9A%A9 target="_blank">React Core 라이브러리 분리와 Akamai CDN 캐시 적용</a></li><li><a href=https://umsungjun.com/blog/%EB%B0%B0%ED%8F%AC-%ED%9B%84-%EB%B3%80%EA%B2%BD%EB%90%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%9D%98-%EC%9B%90%EC%9D%B8-%EB%B6%84%EC%84%9D%EA%B3%BC-%EC%BA%90%EC%8B%9C-%EB%B2%84%EC%8A%A4%ED%8C%85-%EC%A0%81%EC%9A%A9 target="_blank">배포 후 변경되지 않는 이미지의 원인 분석과 캐시 버스팅 적용</a></li><li><a href=https://umsungjun.com/blog/useinfinitequery%EB%A1%9C-%EB%AC%B4%ED%95%9C%EC%8A%A4%ED%81%AC%EB%A1%A4-%EA%B2%80%EC%83%89-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC-%EA%B0%9C%EC%84%A0 target="_blank">useInfiniteQuery로 무한스크롤 검색 리스트 상태 관리 개선</a></li><li><a href=https://umsungjun.com/blog/youtube-iframe-%EA%B4%80%EB%A0%A8-%EC%98%81%EC%83%81-%EC%A0%9C%EA%B1%B0-%EB%8C%80%EC%B2%B4-%EB%B0%A9%EB%B2%95 target="_blank">YouTube iframe 관련 영상 제거 대체 방법</a></li><li><a href=https://umsungjun.com/blog/autowini-web-%ED%86%B5%ED%95%A9-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-playwright-e2e-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8F%84%EC%9E%85-claude-code-%EC%9E%90%EB%8F%99%ED%99%94 target="_blank">Autowini WEB 통합 프로젝트 Playwright E2E 테스트 도입 + Claude Code 자동화</a></li><li><a href=https://umsungjun.com/blog/react-lazy-suspense-%EC%82%AC%EC%9A%A9-%EC%8B%9C-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%84%ED%99%98-%EA%B9%9C%EB%B9%A1%EC%9E%84%ED%9D%B0-%ED%99%94%EB%A9%B4-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0 target="_blank">React Lazy + Suspense 사용 시 페이지 전환 깜빡임(흰 화면) 문제 해결</a></li></ul>
+<a href="https://umsungjun.com/blog"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/h-blog.svg?v=0e88f5d8"><img alt="Latest Blog Posts" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/h-blog.svg?v=0e88f5d8" width="205"></picture></a>
+
+<a href="https://umsungjun.com/blog/autowini-item-detail-jsp-next-migration"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/post-1.svg?v=a89f9c1c"><img alt="Autowini 매물 상세 페이지 JSP → Next.js 이관과 SSR 도입에서 만난 CDN 문제" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/post-1.svg?v=a89f9c1c" width="378"></picture></a> <a href="https://umsungjun.com/blog/umsungjuncom%EC%9D%84-%EB%A7%8C%EB%93%A4%EA%B2%8C-%EB%90%9C-%EC%9D%B4%EC%9C%A0%EC%99%80-%ED%8E%98%EC%9D%B4%EC%A7%80%EB%B3%84-%EC%86%8C%EA%B0%9C"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/post-2.svg?v=f9497c5f"><img alt="umsungjun.com을 만들게 된 이유와 페이지별 소개" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/post-2.svg?v=f9497c5f" width="378"></picture></a> <a href="https://umsungjun.com/blog/nextjs-%EB%A0%8C%EB%8D%94%EB%A7%81-%EB%B0%A9%EC%8B%9D-%EB%84%A4-%EA%B0%80%EC%A7%80csr-ssr-ssg-isr%EC%99%80-hydration-%ED%86%BA%EC%95%84%EB%B3%B4%EA%B8%B0"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/post-3.svg?v=9072e1d8"><img alt="Next.js 렌더링 방식 네 가지(CSR, SSR, SSG, ISR)와 Hydration 톺아보기" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/post-3.svg?v=9072e1d8" width="378"></picture></a> <a href="https://umsungjun.com/blog/%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%A0%84%EC%86%A1%EB%9F%89-31mb-12mb-cdn%EA%B3%BC-srcset%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/post-4.svg?v=7df78077"><img alt="이미지 전송량 31MB → 1.2MB, CDN과 srcset으로 이미지 최적화하기" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/post-4.svg?v=7df78077" width="378"></picture></a>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/h-channels.svg?v=cf4ecdf0"><img alt="Managed Channels" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/h-channels.svg?v=cf4ecdf0" width="226"></picture>
+
+<a href="https://www.youtube.com/@sungjunnmusic"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/ch-1.svg?v=3ee3ecca"><img alt="SUNGJUNN" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/ch-1.svg?v=3ee3ecca" width="378"></picture></a> <a href="https://www.youtube.com/@inganseosa"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/ch-2.svg?v=af66a338"><img alt="인간서사" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/ch-2.svg?v=af66a338" width="378"></picture></a> <a href="https://www.youtube.com/@3초개발면접"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/ch-3.svg?v=13cb0bd7"><img alt="3초 개발 면접" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/ch-3.svg?v=13cb0bd7" width="378"></picture></a> <a href="https://www.youtube.com/@3초경제상식"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/ch-4.svg?v=d73a7ab4"><img alt="3초 경제 상식" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/ch-4.svg?v=d73a7ab4" width="378"></picture></a>
+
+Instagram&nbsp; [@3sec.dev.interview](https://www.instagram.com/3sec.dev.interview/)&nbsp;&nbsp;[@3sec.econ.basics](https://www.instagram.com/3sec.econ.basics/)

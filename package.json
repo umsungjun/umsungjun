@@ -11,6 +11,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "rss-parser": "^3.13.0"
+    "fontkit": "^3.1.1",
+    "rss-parser": "^3.13.0",
+    "subset-font": "^2.10.0"
   }
 }
