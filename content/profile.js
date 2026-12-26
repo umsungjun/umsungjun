@@ -17,6 +17,10 @@ export const PACKAGES = [
     name: "react-device-check",
     desc: "Lightweight React hooks for accurate device and OS detection — zero dependencies, works in both React and Next.js",
   },
+  {
+    name: "next-hydration",
+    desc: "Finds the element behind hydration errors (Minified React error #418) in production Next.js apps, with the server and browser values",
+  },
 ];
 
 // asset 은 assets/channels 의 배너·프로필 이미지 이름
