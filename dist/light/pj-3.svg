@@ -9,8 +9,8 @@
 <rect x=".5" y=".5" width="409" height="213" rx="11.5" fill="#ffffff" stroke="#e5e5e5"/>
 <rect x="22.4" y="22.4" width="19.200000000000003" height="19.200000000000003" fill="#ffffff"/><path transform="translate(20 20) scale(1)" fill="#CB3837" d="M1.763 0C.786 0 0 .786 0 1.763v20.474C0 23.214.786 24 1.763 24h20.474c.977 0 1.763-.786 1.763-1.763V1.763C24 .786 23.214 0 22.237 0zM5.13 5.323l13.837.019-.009 13.836h-3.464l.01-10.382h-3.456L12.04 19.17H5.113z"/>
 <text x="54" y="38" font-family="f-sans-b, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="17" fill="#0a0a0a" letter-spacing="-0.2">next-hydration</text>
-<rect x="340.00390625" y="22" width="49.99609375" height="22" rx="6" fill="#f0f0f0"/>
-<text x="365.001953125" y="37" font-family="f-sans-sb, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12" fill="#0a0a0a" text-anchor="middle">v0.1.0</text>
+<rect x="342.16015625" y="22" width="47.83984375" height="22" rx="6" fill="#f0f0f0"/>
+<text x="366.080078125" y="37" font-family="f-sans-sb, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12" fill="#0a0a0a" text-anchor="middle">v0.1.1</text>
 <text x="20" y="74" font-family="f-sans-r, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" fill="#404040">Finds the element behind hydration errors (Minified React</text>
 <text x="20" y="94" font-family="f-sans-r, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" fill="#404040">error #418) in production Next.js apps, with the server and</text>
 <text x="20" y="114" font-family="f-sans-r, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="13.5" fill="#404040">browser values</text>
