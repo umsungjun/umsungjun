@@ -14,7 +14,8 @@ export const fetchNpmStats = async (pkg) => {
     const rangeEnd = end > today ? today : end;
     const range = `${start.toISOString().slice(0, 10)}:${rangeEnd.toISOString().slice(0, 10)}`;
     const point = await fetch(`https://api.npmjs.org/downloads/point/${range}/${pkg}`);
-    if (point.ok) downloads += (await point.json()).downloads ?? 0;
+    if (!point.ok) throw new Error(`npm downloads ${pkg} ${point.status}`);
+    downloads += (await point.json()).downloads ?? 0;
     start = new Date(rangeEnd);
     start.setDate(start.getDate() + 1);
   }

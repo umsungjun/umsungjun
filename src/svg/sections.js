@@ -93,7 +93,8 @@ const repoAvatar = (d, c, owner, x, y, s, id) => {
 export const CONTRIB_PARTS = 2;
 export const contribLogos = (c, part) => {
   const d = createDoc();
-  const rows = [...CONTRIBUTIONS].sort((a, b) => b.prs.length - a.prs.length).slice(part * 4, part * 4 + 4);
+  const merged = ({ prs }) => prs.filter(([emoji]) => emoji === "✨").length;
+  const rows = [...CONTRIBUTIONS].sort((a, b) => merged(b) - merged(a)).slice(part * 4, part * 4 + 4);
   const step = CARD_W / 4;
   const S = 56;
   const items = rows.map((row, i) => {
@@ -104,7 +105,7 @@ export const contribLogos = (c, part) => {
       repoAvatar(d, c, owner, cx - S / 2, 14, S, `l${i}`),
       d.text(cx, 96, name, { font: "sans-sb", size: fit(name, "sans-sb", 13, step - 10), fill: c.ink, anchor: "middle" }),
       d.text(cx, 113, owner, { font: "sans-r", size: 11, fill: c.muted, anchor: "middle" }),
-      d.text(cx, 140, `${row.prs.length} PR`, { font: "sans-b", size: 14, fill: c.accent, anchor: "middle" }),
+      d.text(cx, 140, `${merged(row)} PR`, { font: "sans-b", size: 14, fill: c.accent, anchor: "middle" }),
     ].join("");
   });
   return d.finish({ width: CARD_W, height: 150, title: rows.map((r) => r.repo).join(", "), body: items.join("\n") });

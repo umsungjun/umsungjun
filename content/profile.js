@@ -53,7 +53,7 @@ export const CHANNELS = [
   },
 ];
 
-// 기여 목록. emoji 는 기존 README 표기 그대로 둔다
+// 기여 목록. ✨ 는 병합됨, 🌱 는 아직 열려 있거나 병합되지 않고 닫힘. 카드의 PR 수는 ✨ 만 센다
 export const CONTRIBUTIONS = [
   {
     repo: "toss/es-toolkit",
@@ -62,7 +62,7 @@ export const CONTRIBUTIONS = [
     prs: [
       ["✨", 1159, "<code>ary</code> 함수 벤치마크 추가"],
       ["✨", 1197, "<code>identity</code> 함수 벤치마크 추가"],
-      ["✨", 1273, "<code>take</code> 함수 JSDoc 및 벤치마크 추가"],
+      ["✨", 1273, "<code>take</code> 함수 테스트 및 JSDoc 추가"],
       ["✨", 1695, "<code>map</code>·<code>set</code> 모듈의 누락된 <code>forEach</code>/<code>countBy</code> export 추가"],
     ],
   },
@@ -75,8 +75,8 @@ export const CONTRIBUTIONS = [
       ["🌱", 29314, "MDN <code>for...of</code> 문서 영어 원문과 동기화"],
       ["✨", 29417, "MDN <code>Set</code> 문서를 영어 원문과 동기화"],
       ["🌱", 29429, "MDN <code>matchmedia</code> 영어 원문과 동기화"],
-      ["🌱", 29457, "MDN <code>Fetch API</code> 영어 원문과 동기화"],
-      ["✨", 29482, "MDN <code>::first-letter</code> 문서를 영어 원문과 동기화"],
+      ["✨", 29457, "MDN <code>Fetch API</code> 영어 원문과 동기화"],
+      ["✨", 29482, "MDN <code>::first-letter</code> 신규 번역"],
       ["✨", 29737, "MDN <code>Window: requestAnimationFrame() method</code> 영어 원문과 동기화"],
       ["✨", 29831, "MDN <code>Document: DOMContentLoaded</code> 이벤트 영어 원문과 동기화"],
       ["✨", 29895, "MDN <code>Document: Response: Response() constructor</code> 신규 번역"],
@@ -87,7 +87,7 @@ export const CONTRIBUTIONS = [
     repo: "toss/frontend-fundamentals",
     label: "toss / Frontend Fundamentals",
     prs: [
-      ["✨", 207, "이미지 예시를 코드 블록으로 변경, 설명 문구 개선"],
+      ["🌱", 207, "이미지 예시를 코드 블록으로 변경, 설명 문구 개선"],
       ["✨", 211, "이미지 경로 수정으로 렌더링 문제 해결"],
       ["✨", 380, "이미지 파일 <code>import</code> 시 타입 에러 해결 방법 추가"],
     ],
