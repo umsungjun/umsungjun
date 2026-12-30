@@ -2,18 +2,18 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/h-projects.svg?v=2e5bbc16"><img alt="My Open Source Projects" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/h-projects.svg?v=2e5bbc16" width="282"></picture>
 
-<a href="https://www.npmjs.com/package/react-head-safe"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/pj-1.svg?v=d879cb90"><img alt="react-head-safe" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/pj-1.svg?v=d879cb90" width="378"></picture></a> <a href="https://www.npmjs.com/package/react-device-check"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/pj-2.svg?v=35fd5ddf"><img alt="react-device-check" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/pj-2.svg?v=35fd5ddf" width="378"></picture></a> <a href="https://www.npmjs.com/package/next-hydration"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/pj-3.svg?v=8c978e40"><img alt="next-hydration" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/pj-3.svg?v=8c978e40" width="378"></picture></a>
+<a href="https://www.npmjs.com/package/react-head-safe"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/pj-1.svg?v=29b59ec4"><img alt="react-head-safe" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/pj-1.svg?v=29b59ec4" width="378"></picture></a> <a href="https://www.npmjs.com/package/react-device-check"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/pj-2.svg?v=67ac01b1"><img alt="react-device-check" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/pj-2.svg?v=67ac01b1" width="378"></picture></a> <a href="https://www.npmjs.com/package/next-hydration"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/pj-3.svg?v=7e7767d2"><img alt="next-hydration" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/pj-3.svg?v=7e7767d2" width="378"></picture></a>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/h-contrib.svg?v=babce5fe"><img alt="Open Source Contribution" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/h-contrib.svg?v=babce5fe" width="289"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/contrib-1.svg?v=52160bb7"><img alt="open source contribution" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/contrib-1.svg?v=52160bb7" width="378"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/contrib-2.svg?v=35dce24d"><img alt="open source contribution" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/contrib-2.svg?v=35dce24d" width="378"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/contrib-1.svg?v=f185ab87"><img alt="open source contribution" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/contrib-1.svg?v=f185ab87" width="378"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/light/contrib-2.svg?v=35dce24d"><img alt="open source contribution" src="https://raw.githubusercontent.com/umsungjun/umsungjun/main/dist/dark/contrib-2.svg?v=35dce24d" width="378"></picture>
 
 <details open>
 <summary><b><a href="https://github.com/toss/es-toolkit">toss / es-toolkit</a></b></summary>
 <ul>
   <li>✨ <a href="https://github.com/toss/es-toolkit/pull/1159">PR #1159</a> - <code>ary</code> 함수 벤치마크 추가</li>
   <li>✨ <a href="https://github.com/toss/es-toolkit/pull/1197">PR #1197</a> - <code>identity</code> 함수 벤치마크 추가</li>
-  <li>✨ <a href="https://github.com/toss/es-toolkit/pull/1273">PR #1273</a> - <code>take</code> 함수 JSDoc 및 벤치마크 추가</li>
+  <li>✨ <a href="https://github.com/toss/es-toolkit/pull/1273">PR #1273</a> - <code>take</code> 함수 테스트 및 JSDoc 추가</li>
   <li>✨ <a href="https://github.com/toss/es-toolkit/pull/1695">PR #1695</a> - <code>map</code>·<code>set</code> 모듈의 누락된 <code>forEach</code>/<code>countBy</code> export 추가</li>
 </ul>
 </details>
@@ -26,8 +26,8 @@
   <li>🌱 <a href="https://github.com/mdn/translated-content/pull/29314">PR #29314</a> - MDN <code>for...of</code> 문서 영어 원문과 동기화</li>
   <li>✨ <a href="https://github.com/mdn/translated-content/pull/29417">PR #29417</a> - MDN <code>Set</code> 문서를 영어 원문과 동기화</li>
   <li>🌱 <a href="https://github.com/mdn/translated-content/pull/29429">PR #29429</a> - MDN <code>matchmedia</code> 영어 원문과 동기화</li>
-  <li>🌱 <a href="https://github.com/mdn/translated-content/pull/29457">PR #29457</a> - MDN <code>Fetch API</code> 영어 원문과 동기화</li>
-  <li>✨ <a href="https://github.com/mdn/translated-content/pull/29482">PR #29482</a> - MDN <code>::first-letter</code> 문서를 영어 원문과 동기화</li>
+  <li>✨ <a href="https://github.com/mdn/translated-content/pull/29457">PR #29457</a> - MDN <code>Fetch API</code> 영어 원문과 동기화</li>
+  <li>✨ <a href="https://github.com/mdn/translated-content/pull/29482">PR #29482</a> - MDN <code>::first-letter</code> 신규 번역</li>
   <li>✨ <a href="https://github.com/mdn/translated-content/pull/29737">PR #29737</a> - MDN <code>Window: requestAnimationFrame() method</code> 영어 원문과 동기화</li>
   <li>✨ <a href="https://github.com/mdn/translated-content/pull/29831">PR #29831</a> - MDN <code>Document: DOMContentLoaded</code> 이벤트 영어 원문과 동기화</li>
   <li>✨ <a href="https://github.com/mdn/translated-content/pull/29895">PR #29895</a> - MDN <code>Document: Response: Response() constructor</code> 신규 번역</li>
@@ -38,7 +38,7 @@
 <details>
 <summary><b><a href="https://github.com/toss/frontend-fundamentals">toss / Frontend Fundamentals</a></b></summary>
 <ul>
-  <li>✨ <a href="https://github.com/toss/frontend-fundamentals/pull/207">PR #207</a> - 이미지 예시를 코드 블록으로 변경, 설명 문구 개선</li>
+  <li>🌱 <a href="https://github.com/toss/frontend-fundamentals/pull/207">PR #207</a> - 이미지 예시를 코드 블록으로 변경, 설명 문구 개선</li>
   <li>✨ <a href="https://github.com/toss/frontend-fundamentals/pull/211">PR #211</a> - 이미지 경로 수정으로 렌더링 문제 해결</li>
   <li>✨ <a href="https://github.com/toss/frontend-fundamentals/pull/380">PR #380</a> - 이미지 파일 <code>import</code> 시 타입 에러 해결 방법 추가</li>
 </ul>
